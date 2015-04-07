@@ -20,7 +20,7 @@ Current plan is to roughly follow the tutorial for a simple audio player using a
 
     c. Learn how to wire the circuits to include potentiometers in the way I want them.
 
-4. Reformat SD card for FAT16 or FAT32
+4. Reformat SD card for FAT16 (FAT32 not as compatible, so I did FAT16.)
 
 5. Code a basic sine wave in the arduino language
 
@@ -30,4 +30,6 @@ Current plan is to roughly follow the tutorial for a simple audio player using a
 
 8. Consider rewriting in C to get better sample rates and optimization. 
 
-9. Write/update website (likely on github)
+9. Write/update wiki hosted on github
+
+10. Make a video of all the kinds of synthesis I wrote.
